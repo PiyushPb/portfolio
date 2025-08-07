@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+
+/* ===== GLOBAL STYLES ===== */
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+}
+
+/* ===== CSS VARIABLES ===== */
+:root {
+  /* === COLORS === */
+  --color-light: #F7F7EF;
+  --color-dark: #222222;
+  --color-primary: #3157FF;
+  --color-secondary: #1D3499;
+  --color-dark-30: rgba(34, 34, 34, 0.3);
+  --color-light-30: rgba(247, 247, 239, 0.3);
+  --color-border: rgba(247, 247, 239, 0.3);
+
+  /* === FONT SIZES === */
+  --font-xs: 0.875rem;   /* 14px */
+  --font-sm: 1rem;       /* 16px */
+  --font-base: 1.25rem;  /* 20px */
+  --font-lg: 2.25rem;    /* 36px */
+  --font-xl: 12.188rem;  /* 195px */
+}
+
+/* ===== CUSTOM TAILWIND UTILITIES ===== */
+@layer utilities {
+  /* === TEXT COLORS === */
+  .text-light { color: var(--color-light); }
+  .text-dark { color: var(--color-dark); }
+  .text-primary { color: var(--color-primary); }
+  .text-secondary { color: var(--color-secondary); }
+  .text-dark-30 { color: var(--color-dark-30); }
+  .text-light-30 { color: var(--color-light-30); }
+
+  /* === BACKGROUND COLORS === */
+  .bg-light { background-color: var(--color-light); }
+  .bg-dark { background-color: var(--color-dark); }
+  .bg-primary { background-color: var(--color-primary); }
+  .bg-secondary { background-color: var(--color-secondary); }
+  .bg-dark-30 { background-color: var(--color-dark-30); }
+  .bg-light-30 { background-color: var(--color-light-30); }
+
+
+  /* === FONT SIZES === */
+  .text-xs { font-size: var(--font-xs); }
+  .text-sm { font-size: var(--font-sm); }
+  .text-base { font-size: var(--font-base); }
+  .text-lg { font-size: var(--font-lg); }
+  .text-xl { font-size: var(--font-xl); }
+
+  /* === FONT FAMILY === */
+  .font-montserrat { font-family: 'Montserrat', sans-serif; }
+}
